@@ -1,7 +1,11 @@
+;; ns = namespace
+
 (ns blottsbooks.core
   (:gen-class))
 
-(defn -main
-  "I don't do a whole lot ... yet."
-  [& args]
-  (println "Hello, World!"))
+(defn say-welcome [what]
+  (println "Welcome to" what "!"))
+
+;; main = start of app
+(defn -main []
+  (say-welcome "Blotts Books"))
